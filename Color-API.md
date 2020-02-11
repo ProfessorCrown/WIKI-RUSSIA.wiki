@@ -8,7 +8,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Канал цветов</td>
+<td><h4>Канал цветов</h4></td>
 </tr>
 <tr>
 <td>color.RGBToInteger</td>
@@ -17,7 +17,7 @@
 <td>color.integerToRGB</td>
 </tr>
 <tr>
-<td>Смешивание цветов</td>
+<td><h4>Смешивание цветов</td>
 </tr>
 <tr>
 <td>color.blend</td>
@@ -26,7 +26,7 @@
 <td>color.transition</td>
 </tr>
 <tr>
-<td>Преобразование цветовых моделей</td>
+<td><h4>Преобразование цветовых моделей</td>
 </tr>
 <tr>
 <td>color.RGBToHSB</td>
@@ -35,7 +35,7 @@
 <td>color.HSBToRGB</td>
 </tr>
 <tr>
-<td>Сжатие цветов</td>
+<td><h4>Сжатие цветов</td>
 </tr>
 <tr>
 <td>color.to8Bit</td>
