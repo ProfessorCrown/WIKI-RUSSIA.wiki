@@ -58,6 +58,8 @@
 > color.integerToRGB(0xFF00FF)
 > > 255, 0, 255
 
+***
+
 # Смешивание цветов
 ### color.blend( 24-bit int firstColor, 24-bit int secondColor, float [0.0; 1.0] secondColorTransparency): 24-bit int result
 Смешивает два цвета, учитывая прозрачность второго цвета. Например, если вы выполняете эту операцию на цветах `0xFF0000 (красный)` и `0x000000 (черный)` с `0,5` прозрачности второго, то результат будет `0x7F0000 (темно-красный)`:
@@ -67,6 +69,8 @@
 Генерирует переходный цвет между первым и вторым цветами, основываясь на аргументе перехода, где значение `0.0` эквивалентно первому цвету, а `1.0`-второму цвету. Например, если выполнить эту операцию для цветов `0x000000 (черный)` и `0xFFFFFF (белый)` с положением перехода равным `0.5`, то результатом будет `0x7F7F7F (серый)`:
 > color.transition( 0x000000, 0xFFFFFF, 0.5)
 > > 0x7F7F7F
+
+***
 
 # Преобразование цветовых моделей
 ### color.RGBToHSB(8-bit int red, 8-bit int green, 8-bit int blue): int [0; 360] hue, float [0.0; 1.0] saturation, float [0.0; 1.0] brightness
@@ -80,6 +84,8 @@
 > color.HSBToRGB( 360, 1.0, 1.0)
 > > 0xFF, 0xFF, 0xFF
 Для удобства есть также способ `color.HSBToInteger(int [0; 360]* hue, float [0.0; 1.0] saturation, float [0.0; 1.0] brightness): 24-bit int value`
+
+***
 
 # Сжатие цветов
 ### color.to8Bit(24-bit int value): 8-bit int value
