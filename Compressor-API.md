@@ -3,12 +3,16 @@
 ### compressor.pack(string outputPath, string[] fileList): boolean success, string reason
 Пакует файлы из данного списка файлов в один `файловый пакет` по пути `вывода`. Возвращает `true` в случае успеха, `false` и сообщение причины в противном случае.
 
-<div class="highlight highlight-source-lua"><pre>compressor.<span class="pl-c1">pack</span>(<span class="pl-s"><span class="pl-pds">"</span>/Archive.pkg<span class="pl-pds">"</span></span>, {
-	<span class="pl-s"><span class="pl-pds">"</span>/MyFile1.lua<span class="pl-pds">"</span></span>
-	<span class="pl-s"><span class="pl-pds">"</span>/MyFile2.lua<span class="pl-pds">"</span></span>,
-	<span class="pl-s"><span class="pl-pds">"</span>/MyPictures/<span class="pl-pds">"</span></span>
-})</pre></div>
+```lua
+compressor.pack("/Archive.pkg", {
+	"/MyFile1.lua"
+	"/MyFile2.lua",
+	"/MyPictures/"
+})
+```
 
 ### compressor.unpack(string packagePath, string outputPath): boolean success, string reason
 Распаковывает файл пакет из заданного в параметре `packagepath` в каталог поле `выходной путь`. Перезаписывает существующие файлы с теми же именами. Возвращает `true` в случае успеха, `false` и сообщение причины в противном случае.
-> compressor.unpack("/Archive.pkg", "/UnpackedFiles/")
+```lua
+compressor.unpack("/Archive.pkg", "/UnpackedFiles/")
+```
