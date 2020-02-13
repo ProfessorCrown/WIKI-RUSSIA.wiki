@@ -22,7 +22,9 @@ end
 
 ### event.sleep(float delay)
 Спит `задержка` секунд через занят-ждать концепции. Этот метод позволяет обрабатывать обработчики событий, если какое-либо событие происходит во время сна.
-> event.sleep(0.5)
+```lua
+event.sleep(0.5)
+```
 ### event.addHandler(function func[, int interval, int times]): table handler
 Регистрирует оболочку обработчика событий для данного `function` и возвращает ее.
 
